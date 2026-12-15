@@ -1,7 +1,7 @@
 @echo off
 cd /d "%~dp0"
-title Python Snake Game
-echo Starting Snake Game...
+title Classic Games - Snake and Dooz
+echo Starting Classic Games...
 echo.
 
 where py >nul 2>nul
